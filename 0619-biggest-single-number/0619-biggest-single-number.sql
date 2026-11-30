@@ -1,9 +1,8 @@
-/* Write your PL/SQL query statement below */
+# Write your MySQL query statement below
 select max(num) as num
 from (
     select num
-    from mynumbers 
+    from mynumbers
     group by num
-    having count(num)=1
-);
-
+    having count(num) =1
+)as temp
